@@ -1,0 +1,19 @@
+# Virtual Environment (Sab se zaroori - isko GitHub par nahi bhejna)
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables / Secret keys (agar hon)
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
